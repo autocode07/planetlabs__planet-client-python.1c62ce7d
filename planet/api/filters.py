@@ -72,7 +72,7 @@ def and_filter(*predicates):
 
 
 def or_filter(*predicates):
-    ''' Build an `or` filter from the provided predicate filters.
+    """ Build an `or` filter from the provided predicate filters.
 
     >>> import datetime
     >>> n = datetime.datetime(year=2017, month=2, day=14)
@@ -82,14 +82,11 @@ def or_filter(*predicates):
     ... )
     >>> filt['type']
     'OrFilter'
-    >>> filt['config'][0] == \
-    {'config': {'gt': '2017-02-14T00:00:00Z'}, 'field_name': 'acquired', \
-    'type': 'DateRangeFilter'}
+    >>> filt['config'][0] ==     {'config': {'gt': '2017-02-14T00:00:00Z'}, 'field_name': 'acquired',     'type': 'DateRangeFilter'}
     True
-    >>> filt['config'][1] == \
-    {'config': {'gt': 0.1}, 'field_name': 'cloud_cover', 'type': 'RangeFilter'}
+    >>> filt['config'][1] ==     {'config': {'gt': 0.1}, 'field_name': 'cloud_cover', 'type': 'RangeFilter'}
     True
-    '''
+    """
     return _filter('OrFilter', predicates)
 
 
