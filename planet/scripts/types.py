@@ -177,7 +177,8 @@ class StringIn(_FilterFieldValues):
 
     @property
     def _builder(self):
-        return filters.string_filter
+        """TODO: Implement this function"""
+        pass
 
 
 class NumberIn(_FilterFieldValues):

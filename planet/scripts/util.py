@@ -219,10 +219,8 @@ class _BaseOutput(object):
         dl.on_complete = self._report_complete
 
     def _schedule(self):
-        if self._thread.is_alive() and self._running:
-            self._timer = threading.Timer(self.refresh_rate, self._run)
-            self._timer.start()
-            return True
+        """TODO: Implement this function"""
+        pass
 
     def _run(self, exit=False):
         if self._running:
@@ -275,10 +273,9 @@ class AnsiOutput(_BaseOutput):
 
     def _output(self, stats):
         with self._lock:
-            self._stats.update(stats)
-            self._do_output()
-
-    def _do_output(self):
+    def _output(self, stats):
+        """TODO: Implement this function"""
+        pass
         # renders a terminal like:
         # highlighted status rows
         # ....

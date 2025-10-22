@@ -286,20 +286,21 @@ class _DStage(_Stage):
 
 
 class Downloader(object):
-    '''A Downloader manages activation and download of Item Assets from the
+    """A Downloader manages activation and download of Item Assets from the
     Data API. A Downloader should only be processing one request to either
     `activate` or `download` at a time. These functions are synchronous and
     will return on completion. Completion of activation or download events
     can be tracked by changing the `on_complete` method of the Downloader while
     the `stats` function allows for polling of internal state.
-    '''
+    """
 
     def shutdown(self):
-        '''Halt execution.'''
-        raise NotImplementedError()
+        """Halt execution."""
+        """TODO: Implement this function"""
+        pass
 
     def stats(self):
-        '''Retrieve internal state of the Downloader.
+        """Retrieve internal state of the Downloader.
 
         Returns a dict of state:
 
@@ -309,41 +310,45 @@ class Downloader(object):
         - downloaded: `string` representation of MB transferred
         - complete: `int` number of completed downloads
         - pending: `int` number of items awaiting download
-        '''
-        raise NotImplementedError()
+        """
+        """TODO: Implement this function"""
+        pass
 
     def activate(self, items, asset_types):
-        '''Request activation of specified asset_types for the sequence of
+        """Request activation of specified asset_types for the sequence of
         items.
 
         :param items: a sequence of Item representations.
         :param asset_types list: list of asset-type (str)
-        '''
-        raise NotImplementedError()
+        """
+        """TODO: Implement this function"""
+        pass
 
     def download(self, items, asset_types, dest):
-        '''Request activation and download of specified asset_types for the
+        """Request activation and download of specified asset_types for the
         sequence of items.
 
         :param items: a sequence of Item representations.
         :param asset_types list: list of asset-type (str)
         :param dest str: Download destination directory, must exist.
-        '''
-        raise NotImplementedError()
+        """
+        """TODO: Implement this function"""
+        pass
 
     def on_complete(self, item, asset, path=None):
-        '''Notification of processing an item's asset, invoked on completion of
+        """Notification of processing an item's asset, invoked on completion of
         `activate` or `download`.
 
         :param item: The API representation of the item
         :param asset: The API representation of the asset
         :param path: If downloaded, the location of the downloaded asset,
                      otherwise None
-        '''
+        """
+        """TODO: Implement this function"""
         pass
 
 
-class _Downloader(Downloader):
+class _Downloader():
     def __init__(self, client, **opts):
         self._client = client
         self._opts = opts

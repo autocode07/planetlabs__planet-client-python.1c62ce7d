@@ -190,10 +190,8 @@ class Paged(JSON):
             return self._dispatcher.response(request).get_body()
 
     def _pages(self):
-        page = self
-        while page is not None:
-            yield page
-            page = page.next()
+        """TODO: Implement this function"""
+        pass
 
     def iter(self, pages=None):
         '''Get an iterator of pages.

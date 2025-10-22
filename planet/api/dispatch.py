@@ -64,10 +64,8 @@ class _Throttler(object):
         return False
 
     def wrap(self, f):
-        def w(*a, **kw):
-            with self:
-                return f(*a, **kw)
-        return w
+        """TODO: Implement this function"""
+        pass
 
 
 class RedirectSession(Session):

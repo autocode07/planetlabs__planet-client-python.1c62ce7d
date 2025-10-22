@@ -29,7 +29,8 @@ _ISO_FMT = '%Y-%m-%dT%H:%M:%S.%f+00:00'
 
 
 def _planet_json_file():
-    return os.path.join(os.path.expanduser('~'), '.planet.json')
+    """TODO: Implement this function"""
+    pass
 
 
 def read_planet_json():
